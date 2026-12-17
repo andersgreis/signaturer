@@ -1,7 +1,14 @@
 # signaturer
 
-HTML-baserede e-mailsignaturer til Thunderbird.
+HTML-baserede e-mailsignaturer til Thunderbird. Alle billeder er indlejret som base64 — ingen eksterne filafhængigheder.
 
-## Indhold
+## Signaturer
 
-- `anders-greis-signatur.html` — færdig HTML-signatur med indlejrede billeder (base64), klar til Kontoindstillinger → Signatur → Vedhæft signatur fra en fil.
+- `anders-greis-signatur.html` — Momentus Shift
+- `kunstnercoaching-signatur.html` — KunstnerCoaching (uden portræt)
+- `datatoggler-signatur.html` — DataToggler (engelsk)
+- `foreningsakademiet-signatur.html` — Foreningsakademiet
+
+## Brug i Thunderbird
+
+Kontoindstillinger → Signatur → "Vedhæft signatur fra en fil" → vælg den relevante .html-fil.
